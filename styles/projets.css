@@ -264,7 +264,7 @@ body:has(dialog[open]) {
   max-width: 40ch;
   font-size: var(--taille-accroche);
   font-weight: var(--graisse-legere);
-  line-height: 1.35;
+  line-height: 1;
 }
 
 /* Fiche */

@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Dongle:wght@300;400;700&family=Meow+Script&family=Sour+Gummy:wght@400;500;600;700&display=swap");
 
 /* =========================
    MAIN.CSS — général
@@ -37,9 +37,9 @@
 
 
   /* Polices */
-  --police-titre: "Anton", Impact, sans-serif;
-  --police-accent: "Instrument Serif", Georgia, serif;
-  --police-texte: "Plus Jakarta Sans", system-ui, sans-serif;
+  --police-titre: "Sour Gummy", system-ui, sans-serif;
+  --police-accent: "Meow Script", cursive;
+  --police-texte: "Dongle", system-ui, sans-serif;
 
   /* Tailles typographiques */
   --taille-hero: clamp(2.75rem, 0.3333rem + 12.0833vw, 10rem);
@@ -47,11 +47,11 @@
   --taille-h2: clamp(2rem, 1.3333rem + 3.3333vw, 4rem);
   --taille-h3: clamp(1.375rem, 1.25rem + 0.625vw, 1.75rem);
   --taille-intertitre: clamp(1.75rem, 1.4167rem + 1.6667vw, 2.75rem);
-  --taille-accroche: clamp(1.25rem, 1rem + 1.25vw, 2rem);
-  --taille-grand: clamp(1.125rem, 1.0417rem + 0.4167vw, 1.375rem);
-  --taille-texte: clamp(1rem, 0.9583rem + 0.2083vw, 1.125rem);
-  --taille-petit: clamp(0.875rem, 0.8542rem + 0.1042vw, 0.9375rem);
-  --taille-micro: clamp(0.6875rem, 0.6667rem + 0.1042vw, 0.75rem);
+  --taille-accroche: clamp(1.8125rem, 1.45rem + 1.8125vw, 2.9rem);
+  --taille-grand: clamp(1.6312rem, 1.5105rem + 0.6042vw, 1.9937rem);
+  --taille-texte: clamp(1.45rem, 1.3895rem + 0.302vw, 1.6312rem);
+  --taille-petit: clamp(1.2688rem, 1.2386rem + 0.1511vw, 1.3594rem);
+  --taille-micro: clamp(0.9969rem, 0.9667rem + 0.1511vw, 1.0875rem);
 
   /* Graisses */
   --graisse-legere: 300;
@@ -61,7 +61,7 @@
   --graisse-grasse: 700;
 
   /* Interlignage & Espacement */
-  --interligne: 1.6;
+  --interligne: 1.05;
   --interligne-titre: 0.92;
   --titre-debord-haut: 0.15em;
   --titre-debord-bas: 0.25em;
@@ -224,7 +224,7 @@ html {
 body {
   font-family: var(--police-texte);
   font-size: var(--taille-texte);
-  font-weight: var(--graisse-normale);
+  font-weight: var(--graisse-legere);
   line-height: var(--interligne);
 }
 
@@ -232,7 +232,7 @@ h1,
 h2,
 h3 {
   font-family: var(--police-titre);
-  font-weight: var(--graisse-normale);
+  font-weight: var(--graisse-forte);
   line-height: var(--interligne-titre);
   letter-spacing: 0.02em;
 }
@@ -265,6 +265,17 @@ h3 {
   -webkit-text-fill-color: transparent;
   padding-block: var(--titre-debord-haut) var(--titre-debord-bas);
   margin-block: calc(var(--titre-debord-haut) * -1) calc(var(--titre-debord-bas) * -1);
+}
+
+/* Mot manuscrit : pas de texture, sinon les boucles sont coupées */
+:is(h1, h2) .texte-accent,
+:is(h1, h2) .texte-accent * {
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+
+:is(h1, h2) .texte-accent {
+  font-size: 1.25em;
 }
 
 /* Titre en morceaux : chaque morceau garde sa propre couleur */
