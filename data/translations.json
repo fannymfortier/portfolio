@@ -66,7 +66,8 @@
     "projet.introuvable": "Projet introuvable",
     "projet.video": "Vidéo du projet",
     "pied.texte": "Tous droits réservés.",
-    "ponctuation.deuxpoints": " : "
+    "ponctuation.deuxpoints": " : ",
+    "categorie.3d": "Modélisation 3D"
   },
   "en": {
     "site.nom": "Fanny Fortier",
@@ -135,6 +136,7 @@
     "projet.introuvable": "Project not found",
     "projet.video": "Project video",
     "pied.texte": "All rights reserved.",
-    "ponctuation.deuxpoints": ": "
+    "ponctuation.deuxpoints": ": ",
+    "categorie.3d": "3D modeling"
   }
 }

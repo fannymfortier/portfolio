@@ -757,5 +757,270 @@
         "credits": []
       }
     ]
+  },
+  {
+    "id": "robot-3d",
+    "title": "Robot-poisson",
+    "category": "3d",
+    "description_fr": "Créature mécanique modélisée dans Maya, texturée dans Substance et rendue avec Arnold, accompagnée d'une lanterne du même univers.",
+    "description_en": "Mechanical creature modeled in Maya, textured in Substance and rendered with Arnold, alongside a lantern from the same world.",
+    "tags": [
+      "Maya",
+      "Adobe Substance 3D",
+      "Arnold"
+    ],
+    "role_fr": "Conception, modélisation, texture et rendu",
+    "role_en": "Design, modeling, texturing and rendering",
+    "thumbnail": "images/projets/robot/rendu-34.webp",
+    "cover": {
+      "src": "images/projets/robot/rendu-34.webp",
+      "ratio": "1496 / 838",
+      "alt_fr": "Rendu Arnold du robot-poisson",
+      "alt_en": "Arnold render of the robot fish",
+      "caption_fr": "",
+      "caption_en": "",
+      "tools": [
+        "Maya",
+        "Arnold"
+      ],
+      "credits": []
+    },
+    "date": "2025-12",
+    "duration_fr": "",
+    "duration_en": "",
+    "team_fr": "Projet solo",
+    "team_en": "Solo project",
+    "links": {},
+    "content": [
+      {
+        "type": "duo",
+        "title_fr": "Du croquis au modèle",
+        "title_en": "From sketch to model",
+        "text_fr": "J'ai commencé par des croquis pour trouver la silhouette de la créature : une tête de poisson des profondeurs, un corps fait de disques empilés, des pattes articulées et un réservoir sur le dos.",
+        "text_en": "I started with sketches to find the creature's silhouette: a deep-sea fish head, a body made of stacked discs, jointed legs and a tank on its back.",
+        "media": {
+          "src": "images/projets/robot/croquis.webp",
+          "ratio": "1300 / 462",
+          "alt_fr": "Deux croquis du robot-poisson",
+          "alt_en": "Two sketches of the robot fish",
+          "caption_fr": "",
+          "caption_en": "",
+          "tools": [],
+          "credits": [
+            "Fanny Fortier"
+          ]
+        }
+      },
+      {
+        "type": "sequence",
+        "items": [
+          {
+            "src": "images/projets/robot/modelisation.webp",
+            "ratio": "1216 / 816",
+            "alt_fr": "Modèle du robot dans Maya, sans texture",
+            "alt_en": "Untextured robot model in Maya"
+          },
+          {
+            "src": "images/projets/robot/materiaux.webp",
+            "ratio": "1048 / 817",
+            "alt_fr": "Robot avec ses couleurs de base dans Maya",
+            "alt_en": "Robot with base colours in Maya"
+          },
+          {
+            "src": "images/projets/robot/rendu-profil.webp",
+            "ratio": "1600 / 875",
+            "alt_fr": "Rendu de profil avec le réservoir lumineux",
+            "alt_en": "Side render with the glowing tank"
+          },
+          {
+            "src": "images/projets/robot/detail-queue.webp",
+            "ratio": "777 / 697",
+            "alt_fr": "Détail de la texture de la queue",
+            "alt_en": "Close-up of the tail texture"
+          }
+        ],
+        "caption_fr": "Modélisation, matériaux, rendu final et détail de texture",
+        "caption_en": "Modeling, materials, final render and texture detail",
+        "tools": [
+          "Maya",
+          "Adobe Substance 3D",
+          "Arnold"
+        ],
+        "credits": [
+          "Fanny Fortier"
+        ]
+      },
+      {
+        "type": "text",
+        "title_fr": "La lanterne",
+        "title_en": "The lantern",
+        "text_fr": "La lanterne fait partie du même univers que le robot. Même processus : modélisée dans Maya, texturée dans Substance et rendue avec Arnold.",
+        "text_en": "The lantern belongs to the same world as the robot. Same process: modeled in Maya, textured in Substance and rendered with Arnold."
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "src": "images/projets/robot/lanterne-rendu.webp",
+            "alt_fr": "Rendu de la lanterne aux cristaux",
+            "alt_en": "Render of the crystal lantern"
+          },
+          {
+            "src": "images/projets/robot/lanterne-detail.webp",
+            "alt_fr": "Détail des cristaux et des perles",
+            "alt_en": "Close-up of the crystals and pearls"
+          },
+          {
+            "src": "images/projets/robot/lanterne-maya.webp",
+            "alt_fr": "Première version de la lanterne dans Maya",
+            "alt_en": "First version of the lantern in Maya"
+          }
+        ],
+        "caption_fr": "",
+        "caption_en": "",
+        "tools": [
+          "Maya",
+          "Adobe Substance 3D",
+          "Arnold"
+        ],
+        "credits": [
+          "Fanny Fortier"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clout",
+    "title": "Clout",
+    "category": "jeu",
+    "description_fr": "Prototype de jeu mobile inspiré de BitLife, où l'on fait grandir un groupe de musique, de la salle de pratique jusqu'à la gloire.",
+    "description_en": "Mobile game prototype inspired by BitLife, where you grow a band from the practice room to fame.",
+    "tags": [
+      "Figma"
+    ],
+    "role_fr": "Concept, design UI et prototypage",
+    "role_en": "Concept, UI design and prototyping",
+    "thumbnail": "images/projets/clout/vignette.webp",
+    "cover": {
+      "src": "images/projets/clout/prototype-figma.webp",
+      "ratio": "1425 / 720",
+      "alt_fr": "Prototype de Clout dans Figma",
+      "alt_en": "Clout prototype in Figma",
+      "caption_fr": "",
+      "caption_en": "",
+      "tools": [
+        "Figma"
+      ],
+      "credits": []
+    },
+    "date": "2026-06",
+    "duration_fr": "",
+    "duration_en": "",
+    "team_fr": "Projet personnel",
+    "team_en": "Personal project",
+    "links": {},
+    "content": [
+      {
+        "type": "duo",
+        "title_fr": "Le concept",
+        "title_en": "The concept",
+        "text_fr": "Un jeu de simulation de vie comme BitLife, mais centré sur l'industrie de la musique. Chaque semaine, le joueur fait des choix pour son groupe, recrute des membres et voit le tout se raconter dans une ligne du temps.\n\nLe projet est resté au stade de prototype : l'intro, le menu et l'écran principal.",
+        "text_en": "A life simulation game like BitLife, but focused on the music industry. Each week, the player makes choices for their band, recruits members and watches it all unfold in a timeline.\n\nThe project stayed at the prototype stage: the intro, the menu and the main screen.",
+        "media": {
+          "src": "images/projets/clout/ecran-accueil.webp",
+          "ratio": "440 / 895",
+          "alt_fr": "Écran principal de Clout",
+          "alt_en": "Clout main screen",
+          "caption_fr": "",
+          "caption_en": "",
+          "tools": [
+            "Figma"
+          ],
+          "credits": [
+            "Fanny Fortier"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "gabbouffe",
+    "title": "Gab bouffe",
+    "category": "web",
+    "description_fr": "Site de recettes fictif pour un chef influenceur, de l'identité visuelle jusqu'au code.",
+    "description_en": "Fictional recipe website for a chef influencer, from visual identity to code.",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Illustrator"
+    ],
+    "role_fr": "Identité visuelle, design et intégration",
+    "role_en": "Visual identity, design and front-end",
+    "thumbnail": "images/projets/gabbouffe/vignette.webp",
+    "cover": {
+      "src": "images/projets/gabbouffe/logo.webp",
+      "ratio": "800 / 280",
+      "alt_fr": "Logo et déclinaisons de Gab bouffe",
+      "alt_en": "Gab bouffe logo and variations",
+      "caption_fr": "",
+      "caption_en": "",
+      "tools": [
+        "Adobe Illustrator"
+      ],
+      "credits": [
+        "Fanny Fortier"
+      ]
+    },
+    "date": "2025-03",
+    "duration_fr": "",
+    "duration_en": "",
+    "team_fr": "Projet solo",
+    "team_en": "Solo project",
+    "links": {},
+    "content": [
+      {
+        "type": "text",
+        "title_fr": "Le projet",
+        "title_en": "The project",
+        "text_fr": "Réalisé dans mon cours d'interfaces web : un site de recettes pour étudiants et petits budgets. J'ai créé l'identité visuelle dans Illustrator, puis monté le site en HTML, CSS et JavaScript.",
+        "text_en": "Made in my web interfaces course: a recipe site for students and tight budgets. I created the visual identity in Illustrator, then built the site in HTML, CSS and JavaScript."
+      },
+      {
+        "type": "gallery",
+        "images": [
+          {
+            "src": "images/projets/gabbouffe/mobile-accueil.webp",
+            "alt_fr": "Page d'accueil en version mobile",
+            "alt_en": "Mobile homepage"
+          },
+          {
+            "src": "images/projets/gabbouffe/mobile-videos.webp",
+            "alt_fr": "Page Vidéos en version mobile",
+            "alt_en": "Mobile Videos page"
+          },
+          {
+            "src": "images/projets/gabbouffe/recettes.webp",
+            "alt_fr": "Grille des recettes",
+            "alt_en": "Recipe grid"
+          }
+        ],
+        "caption_fr": "",
+        "caption_en": "",
+        "tools": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "credits": [
+          "Fanny Fortier (design, code)",
+          "Photos de contenu : générées avec Gemini"
+        ],
+        "credits_en": [
+          "Fanny Fortier (design, code)",
+          "Content photos: generated with Gemini"
+        ]
+      }
+    ]
   }
 ]
