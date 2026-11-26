@@ -913,7 +913,7 @@
       ],
       "credits": []
     },
-    "date": "2026-06",
+    "date": "2026-02",
     "duration_fr": "",
     "duration_en": "",
     "team_fr": "Projet personnel",
@@ -950,7 +950,6 @@
     "description_fr": "Site de recettes fictif pour un chef influenceur, de l'identité visuelle jusqu'au code.",
     "description_en": "Fictional recipe website for a chef influencer, from visual identity to code.",
     "tags": [
-      "HTML",
       "CSS",
       "JavaScript",
       "Illustrator"
@@ -959,18 +958,17 @@
     "role_en": "Visual identity, design and front-end",
     "thumbnail": "images/projets/gabbouffe/vignette.webp",
     "cover": {
-      "src": "images/projets/gabbouffe/logo.webp",
-      "ratio": "800 / 280",
-      "alt_fr": "Logo et déclinaisons de Gab bouffe",
-      "alt_en": "Gab bouffe logo and variations",
+      "src": "images/projets/gabbouffe/accueil.webp",
+      "ratio": "681 / 595",
+      "alt_fr": "Page d'accueil de Gab bouffe",
+      "alt_en": "Gab bouffe homepage",
       "caption_fr": "",
       "caption_en": "",
       "tools": [
-        "Adobe Illustrator"
+        "HTML",
+        "CSS"
       ],
-      "credits": [
-        "Fanny Fortier"
-      ]
+      "credits": []
     },
     "date": "2025-03",
     "duration_fr": "",
@@ -1020,6 +1018,27 @@
           "Fanny Fortier (design, code)",
           "Content photos: generated with Gemini"
         ]
+      },
+      {
+        "type": "duo",
+        "title_fr": "Identité visuelle",
+        "title_en": "Visual identity",
+        "text_fr": "J'ai conçu le logo de Gab bouffe et ses déclinaisons dans Illustrator.",
+        "text_en": "I designed the Gab bouffe logo and its variations in Illustrator.",
+        "media": {
+          "src": "images/projets/gabbouffe/logo.webp",
+          "ratio": "800 / 280",
+          "alt_fr": "Logo et déclinaisons de Gab bouffe",
+          "alt_en": "Gab bouffe logo and variations",
+          "caption_fr": "",
+          "caption_en": "",
+          "tools": [
+            "Adobe Illustrator"
+          ],
+          "credits": [
+            "Fanny Fortier"
+          ]
+        }
       }
     ]
   }
