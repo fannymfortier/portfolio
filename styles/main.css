@@ -52,6 +52,7 @@
   --taille-texte: clamp(1.45rem, 1.3895rem + 0.302vw, 1.6312rem);
   --taille-petit: clamp(1.2688rem, 1.2386rem + 0.1511vw, 1.3594rem);
   --taille-micro: clamp(0.9969rem, 0.9667rem + 0.1511vw, 1.0875rem);
+  --taille-pilule: clamp(0.6875rem, 0.6667rem + 0.1042vw, 0.75rem);
 
   /* Graisses */
   --graisse-legere: 300;
@@ -265,6 +266,13 @@ h3 {
   -webkit-text-fill-color: transparent;
   padding-block: var(--titre-debord-haut) var(--titre-debord-bas);
   margin-block: calc(var(--titre-debord-haut) * -1) calc(var(--titre-debord-bas) * -1);
+}
+
+/* Pilules (filtres, tags, boutons) en police de titre */
+.controles__bouton,
+.filtre-projets__bouton,
+.carte-projet__tags li {
+  font-family: var(--police-titre);
 }
 
 /* Mot manuscrit : pas de texture, sinon les boucles sont coupées */

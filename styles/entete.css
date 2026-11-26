@@ -61,11 +61,14 @@
 }
 
 .controles__bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   padding: 0.4em 1em;
   border: 1px solid var(--couleur-ligne-forte);
   border-radius: var(--rayon-pilule);
   background: transparent;
-  font-size: var(--taille-micro);
+  font-size: var(--taille-pilule);
   font-weight: var(--graisse-forte);
   letter-spacing: var(--lettres-espacees);
   text-transform: uppercase;

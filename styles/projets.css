@@ -68,12 +68,15 @@
 }
 
 .filtre-projets__bouton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
   padding: 0.5em 1.1em;
   border: 1px solid var(--couleur-ligne-forte);
   border-radius: var(--rayon-pilule);
   background-color: transparent;
-  font-size: var(--taille-micro);
+  font-size: var(--taille-pilule);
   font-weight: var(--graisse-grasse);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -226,10 +229,13 @@
 }
 
 .carte-projet__tags li {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   padding: 0.25em 0.75em;
   border: 1px solid var(--couleur-ligne-forte);
   border-radius: var(--rayon-pilule);
-  font-size: var(--taille-micro);
+  font-size: var(--taille-pilule);
   font-weight: var(--graisse-moyenne);
 }
 
